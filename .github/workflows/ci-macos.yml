@@ -1,5 +1,8 @@
 name: CI - MacOS
 
+permissions:
+  contents: write
+
 on:
   push:
     branches: [ "macos_ci_build", "master" ]
